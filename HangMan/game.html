@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HangMan</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="scripts/api-call.js" defer></script>
+    <script src="scripts/script.js" defer></script>
+  </head>
+  <body>
+    <div class="game-modal">
+      <div class="content">
+        <img src="images/lost.gif" alt="lost" />
+        <h4></h4>
+        <p></p>
+        <p class="time-taken"></p>
+        <button class="play-again"></button>
+      </div>
+    </div>
+    <div class="container">
+      <div class="header">
+        <h1>Hangman</h1>
+        <div class="timer">00:60</div>
+      </div>
+      <div class="hangman-box">
+        <img src="images/hangman-0.svg" alt="img-1" />
+      </div>
+      <div class="game-box">
+        <ul class="word-display"></ul>
+        <h4 class="hint-text">
+          <span>Hint:</span>
+          <b></b>
+        </h4>
+        <h4 class="guessed-text">
+          Incorrect guesses:
+          <b>0 / 6</b>
+        </h4>
+        <div class="keyboard"></div>
+      </div>
+    </div>
+  </body>
+</html>
