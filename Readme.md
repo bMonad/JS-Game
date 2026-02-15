@@ -1,78 +1,56 @@
-# HangMan Game
+# JS-Game
 
-A modern, interactive Hangman game built with HTML, CSS, and JavaScript. This project features real-time word and definition fetching from public APIs, a timer-based challenge, keyboard and mouse support, and a responsive UI.
+Welcome to the JS-Game repository!
 
-## Features
+This project contains a collection of interactive games developed using JavaScript, HTML, and CSS. Each game is designed to help you learn and practice fundamental JavaScript and web development concepts through hands-on experience.
 
-- **Real-Time Quiz Data:**  
-  Fetches random words and their definitions from [Datamuse API](https://api.datamuse.com/) and [Free Dictionary API](https://dictionaryapi.dev/) for each round, ensuring a fresh experience every time.
+## Why This Project?
 
-- **Timer-Based Gameplay:**  
-  Each game session is limited to 60 seconds. The timer is displayed prominently, and the game ends if time runs out.
+- **Learn by Doing:**  
+  Each game demonstrates practical JavaScript concepts such as DOM manipulation, event handling, API integration, and responsive design.
 
-- **Keyboard & Mouse Support:**  
-  Play using on-screen buttons or your physical keyboard for a seamless experience.
+- **Beginner Friendly:**  
+  Suitable for those new to programming or web development, with clear examples and simple code structures.
 
-- **Responsive Design:**  
-  Works well on both desktop and mobile devices.
+- **Skill Building:**  
+  Great for refining your skills, experimenting with new ideas, and understanding how web applications work.
 
-- **Visual Feedback:**  
-  Animated hangman images and modal dialogs for win/loss states, including the correct answer and time taken.
+## Games Included
 
-- **Hint System:**  
-  Each word comes with a real dictionary definition as a hint.
+- Hangman
+- Snake-Game(Upcoming)
+- Rock-Paper-Scissor(Upcoming)
+- Memory-Card(Upcoming)
+- Many more...
 
-## Tools & Technologies Used
+## Technologies Used
 
-- **HTML5**: Markup structure
-- **CSS3**: Styling and responsive layout
-- **JavaScript (ES6+)**: Game logic, API calls, DOM manipulation
-- **APIs**:
-  - [Datamuse API](https://api.datamuse.com/) for random word selection
-  - [Free Dictionary API](https://dictionaryapi.dev/) for word definitions
-- **Google Fonts**: Custom typography
+- **JavaScript (ES6+)**
+- **HTML5**
+- **CSS3**
 
 ## How to Run Locally
 
 1. **Clone the Repository**
 
    ```bash
-   git clone <your-repo-url>
-   cd HangMan
+   git clone https://github.com/bMonad/JS-Game.git
+   cd JS-Game
 
    ```
 
-2. **Directory Structure**
+2. **Open a Game**
+   - Open the desired game’s HTML file (e.g., `HangMan/game.html`) in your web browser.
 
-   ```
-   HangMan/
-   ├── game.html
-   ├── style.css
-   ├── scripts/
-   │   ├── api-call.js
-   │   └── script.js
-   ├── images/
-   │   ├── hangman-0.svg
-   │   ├── hangman-1.svg
-   │   └── ... (up to hangman-6.svg, victory.gif, lost.gif)
-   ```
+3. **No Dependencies Required**
+   - All games run directly in the browser without any additional setup.
 
-## Developer Notes
+## Contributing
 
-- **Keyboard Shortcuts:**  
-  You can use your keyboard to guess letters directly.
-
-- **API Fallback:**  
-  If the APIs fail, the game falls back to a default word and definition.
-
-- **Customization:**  
-  You can add more images or adjust the timer by editing the `script.js` file.
+Feel free to fork the repository, add your own games, or improve existing ones. Contributions are welcome!
 
 ## Credits
 
 - **Developer:** bMonad
-- **APIs:** [Datamuse](https://api.datamuse.com/), [Free Dictionary API](https://dictionaryapi.dev/)
 
----
-
-Enjoy playing and feel free to contribute or suggest improvements! 💕
+🐷Enjoy learning and coding with JS-Game! ``````
