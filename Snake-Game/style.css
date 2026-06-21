@@ -1,0 +1,149 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+:root {
+  /* Colors */
+  --bg-primary-color: #141414;
+  --bg-modal-color: #141414bb;
+  --bg-secondary-color: #2c2c2c;
+  --bg-fill-color: #c12222;
+  --bg-food-color: #17af4c;
+  --box-color: #909090;
+  --text-primary-color: #cfcfcf;
+
+  /* Border Color */
+  --border-primary-color: #1a1a1a72;
+  --border-secondary-color: #373737;
+  --board-border-color: #790111;
+
+  /* Spacing variables */
+  --space-xxs: 1px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-base: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 40px;
+}
+
+html {
+  background-color: var(--bg-primary-color);
+  color: var(--text-primary-color);
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+
+main,
+section {
+  width: 100%;
+  height: 100%;
+}
+
+.btn {
+  padding: var(--space-sm) var(--space-md);
+  border: none;
+  border-radius: var(--space-sm);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+section {
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  padding: var(--space-lg);
+}
+
+section .infos {
+  display: flex;
+  justify-content: space-between;
+}
+
+.info {
+  padding: var(--space-xs) var(--space-sm);
+  border: 1px solid var(--border-secondary-color);
+  border-radius: var(--space-sm);
+}
+
+section .board {
+  flex-grow: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+  grid-template-rows: repeat(auto-fill, minmax(40px, 1fr));
+  border: 2px solid var(--board-border-color);
+  border-radius: var(--space-xs);
+}
+
+.box {
+  border: 1px dashed var(--border-primary-color);
+}
+
+.head {
+  border-radius: var(--space-lg) var(--space-lg) 0;
+}
+.fill {
+  background-color: var(--bg-fill-color);
+}
+
+.food {
+  height: 25px;
+  width: 25px;
+  background-color: var(--bg-food-color);
+  border-radius: var(--space-lg);
+  place-self: center;
+}
+
+.modal {
+  height: 100vh;
+  width: 100vw;
+  position: fixed;
+  top: 0;
+  background: var(--bg-modal-color);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal .start-game,
+.modal .game-over {
+  height: 150px;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-lg);
+  background-color: var(--bg-secondary-color);
+  padding: var(--space-sm);
+  border-radius: var(--space-md);
+}
+
+.modal .game-over {
+  display: none;
+}
